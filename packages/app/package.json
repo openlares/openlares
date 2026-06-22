@@ -20,18 +20,18 @@
     "@openlares/db": "workspace:*",
     "@openlares/game-engine": "workspace:*",
     "@openlares/ui": "workspace:*",
-    "next": "^16.2.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-resizable-panels": "^4.8.0",
-    "zustand": "^5.0.12"
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-resizable-panels": "^4.11.2",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.2",
+    "@tailwindcss/postcss": "^4.3.1",
     "@types/node": "25.5.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.2.17",
     "@types/react-dom": "^19.0.0",
-    "tailwindcss": "^4.2.2",
+    "tailwindcss": "^4.3.1",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0"
   }
